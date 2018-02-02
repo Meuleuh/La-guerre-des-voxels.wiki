@@ -2,4 +2,4 @@ Voici le seul élément présent dans le jeu *et qui subira plusieurs modificati
 
 *Malheureusement, ça reste encore à être implémenté!*
 
-![Exemple de chaussure actuelle]( La-guerre-des-voxels/Screenshots/Chaussure v2.png )
+![Exemple de modèle de chaussure actuelle](https://github.com/Meuleuh/La-guerre-des-voxels/blob/master/Screenshots/Chaussure%20v2.png?raw=true)
