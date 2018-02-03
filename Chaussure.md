@@ -1,5 +1,6 @@
-Voici le seul élément présent dans le jeu *et qui subira plusieurs modifications avant que je rajoute d'autres éléments*. Cette chaussure *seule* sera *prochainement* fragmentée, modifiée pour ainsi ressembler plus à une véritable chaussure et permettre de gérer la couleur de chacune de ses parties indépendamment des autres, permettant ainsi de nécessiter aucune voir très peu de textures pour une multitude de possibilités!
+Voici le seul élément à vous mettre sous la dent. En plus, elle est seule!
 
-*Malheureusement, ça reste encore à être implémenté!*
+Depuis le Pre-Build 1.1.0:
+-Elle est maintenant fragmentée en plusieurs parties ce qui permet avec l'aide de son propre code de modifier la couleur de ses propres parties de façon indépendantes des autres. Pour mieux comprendre [voici un premier aperçu de la personnalisation de la chaussure](https://www.youtube.com/watch?v=VZElqfSqsm4&feature=youtu.be)
 
 ![Exemple de modèle de chaussure actuelle](https://github.com/Meuleuh/La-guerre-des-voxels/blob/master/Screenshots/Chaussure%20v2.png?raw=true)
